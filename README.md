@@ -4,6 +4,9 @@ An advanced 3D visualization of the **Intermediate Axis Theorem** (Dzhanibekov E
 
 ![Simulation Preview](https://via.placeholder.com/800x450.png?text=Interactive+Dzhanibekov+Simulation+Preview) 
 
+https://drive.google.com/file/d/1BHk0jKFTdn7pOy9S-sA21OvYLbgilOrZ/view?usp=sharing
+
+
 ## Key Features
 
 - **Real-time Physics**: High-precision Runge-Kutta 4 (RK4) integration with quaternion-based rotation logic.
