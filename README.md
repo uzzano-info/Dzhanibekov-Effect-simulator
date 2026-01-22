@@ -2,7 +2,7 @@
 
 An advanced 3D visualization of the **Intermediate Axis Theorem** (Dzhanibekov Effect) featuring a modular physics engine, real-time interactive controls, and responsive UI.
 
-![Simulation Preview](https://via.placeholder.com/800x450.png?text=Interactive+Dzhanibekov+Simulation+Preview) 
+![Simulation Preview](https://drive.google.com/uc?export=view&id=1BHk0jKFTdn7pOy9S-sA21OvYLbgilOrZ)
 
 https://drive.google.com/file/d/1BHk0jKFTdn7pOy9S-sA21OvYLbgilOrZ/view?usp=sharing
 
