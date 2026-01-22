@@ -4,6 +4,12 @@ An advanced 3D visualization of the **Intermediate Axis Theorem** (Dzhanibekov E
 
 ![Simulation Preview](https://drive.google.com/uc?export=view&id=1BHk0jKFTdn7pOy9S-sA21OvYLbgilOrZ)
 
+### 🌌 Real-world Demonstration (Space)
+To see how this phenomenon occurs in zero-gravity, watch this footage from the International Space Station (ISS):
+
+[![Dzhanibekov Effect in Space](https://img.youtube.com/vi/wzxacgLG4o8/0.jpg)](https://youtube.com/shorts/wzxacgLG4o8)
+
+*Video: The Dzhanibekov Effect demonstrated by astronauts in space.*
 
 ## Key Features
 
@@ -71,13 +77,6 @@ In the absence of external impulses, the white vector $\mathbf{L}$ remains fixed
 
 ## Physics Background
 The Dzhanibekov effect, or intermediate axis theorem, is a counter-intuitive phenomenon in rigid body dynamics where rotation around the intermediate principal axis of inertia is unstable. This simulator allows you to observe how angular momentum remains conserved while the rotation axis precesses wildly during the flip.
-
-### 🌌 Real-world Demonstration (Space)
-To see how this phenomenon occurs in zero-gravity, watch this footage from the International Space Station (ISS):
-
-[![Dzhanibekov Effect in Space](https://img.youtube.com/vi/wzxacgLG4o8/0.jpg)](https://youtube.com/shorts/wzxacgLG4o8)
-
-*Video: The Dzhanibekov Effect demonstrated by astronauts in space.*
 
 ## License
 This project is open-source and available under the MIT License.
