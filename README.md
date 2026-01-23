@@ -7,9 +7,10 @@ An advanced 3D visualization of the **Intermediate Axis Theorem** (Dzhanibekov E
 ### 🌌 Real-world Demonstration (Space)
 To see how this phenomenon occurs in zero-gravity, watch this footage from the International Space Station (ISS):
 
-[![Dzhanibekov Effect in Space](https://img.youtube.com/vi/wzxacgLG4o8/0.jpg)](https://youtube.com/shorts/wzxacgLG4o8)
+https://github.com/user-attachments/assets/f704582e-59ef-49ca-8380-328e99356777
 
 *Video: The Dzhanibekov Effect demonstrated by astronauts in space.*
+
 
 ## Key Features
 
